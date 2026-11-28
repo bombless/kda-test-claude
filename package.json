@@ -1,0 +1,14 @@
+{
+  "name": "kda-test-claude",
+  "version": "0.1.0",
+  "description": "单层 KDA（Kimi Delta Attention）在 tinyShakespeare 上预测下一个词元是不是标点符号",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node test/gradcheck.js && node test/pool.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
